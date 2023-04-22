@@ -6,7 +6,7 @@ Here are the recommended settings that work well with Titanius Launcher:
 
 ### Frontend
 
-Recalbox can pick up the most systems that AmberELEC or JelOS recognize. Manually configure the rest of folders.
+Recalbox can pick up the most systems that AmberELEC or JelOS recognize. Manually configure the rest of the folders.
 
 <img width="960" alt="SkraperUI_Frontend" src="https://user-images.githubusercontent.com/287734/233768198-448d187e-af54-4ee7-a44a-37dace69677d.png">
 
