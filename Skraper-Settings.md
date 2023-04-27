@@ -26,7 +26,7 @@ Auto-favorite is a nice feature as well to add the most popular games to favorit
 
 ### Metadata
 
-Leave metadata as-is
+Make sure that `Activate normalized genres` is enabled, this will be required for game filters to work in Titanius Launcher.
 
 <img width="960" alt="SkraperUI_Metadata" src="https://user-images.githubusercontent.com/287734/233768207-08f572b5-309d-4f98-80d1-957c0d8e1002.png">
 
